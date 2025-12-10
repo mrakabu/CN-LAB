@@ -1,0 +1,17 @@
+Program 4: Implement simple ESS and transmitting nodes in a wireless LAN by simulation and determine performance with respect to transmission of packets.
+
+Run AWK:
+awk -f prog4.awk prog4.tr
+
+HOW TO RUN (Linux / NS2)
+Step 1: Save file
+prog4.tcl
+
+Step 2: Run
+ns prog4.tcl
+
+Step 3: View wireless LAN animation
+nam prog4.nam
+
+Step 4 (optional): Calculate throughput
+awk -f prog4.awk prog4.tr

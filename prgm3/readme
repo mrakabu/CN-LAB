@@ -1,0 +1,23 @@
+Program 3: Implement an Ethernet LAN using n nodes and set
+ multiple traffic nodes and plot congestion
+  window for different source/destination.
+
+
+  HOW TO RUN (Linux / NS2)
+Step 1: Save file
+prog3.tcl
+
+Step 2: Run simulation
+ns prog3.tcl
+
+Step 3: View LAN animation
+nam prog3.nam
+
+Step 4: View congestion window graph
+
+NS2 automatically opens a graph:
+
+xgraph tcp1.xg tcp2.xg
+
+
+You’ll see two cwnd curves (one for each traffic flow).

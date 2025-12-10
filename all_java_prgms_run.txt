@@ -1,0 +1,132 @@
+RUNNING PROCEDURE FOR EACH PROGRAM
+1. Bellman Ford Algorithm
+
+File Name: BellmanFord.java
+
+Compile:
+
+javac BellmanFord.java
+
+
+Run:
+
+java BellmanFord
+
+
+Input: Number of vertices, adjacency matrix, source vertex
+Output: Shortest path from source to all vertices
+
+2. CRC-CCITT (16-bit)
+
+File Name: CRC.java
+
+Compile:
+
+javac CRC.java
+
+
+Run:
+
+java CRC
+
+
+Input: Data bits and divisor bits
+Output: CRC code and transmitted data
+
+3. TCP Client-Server (File Transfer)
+Server Program
+
+File Name: Server.java
+
+Compile:
+
+javac Server.java
+
+
+Run:
+
+java Server
+
+Client Program
+
+File Name: Client.java
+
+Compile:
+
+javac Client.java
+
+
+Run:
+
+java Client
+
+
+Input: File name
+Output: Contents of the file if present
+
+✅ NOTE: Server must be started before the client
+✅ Requested file must exist in server directory
+
+4. UDP Datagram Socket
+Server
+
+File Name: UDPServer.java
+
+Compile:
+
+javac UDPServer.java
+
+
+Run:
+
+java UDPServer
+
+Client
+
+File Name: UDPClient.java
+
+Compile:
+
+javac UDPClient.java
+
+
+Run:
+
+java UDPClient
+
+
+Output: Message sent from client displayed on server side
+
+5. RSA Encryption and Decryption
+
+File Name: RSA.java
+
+Compile:
+
+javac RSA.java
+
+
+Run:
+
+java RSA
+
+
+Input: Plain text message
+Output: Encrypted and decrypted message
+
+6. Leaky Bucket Algorithm
+
+File Name: LeakyBucket.java
+
+Compile:
+
+javac LeakyBucket.java
+
+
+Run:
+
+java LeakyBucket
+
+
+Input: Bucket size and number of incoming packets
+Output: Packet transmission and packet drop information

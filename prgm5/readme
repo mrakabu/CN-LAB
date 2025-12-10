@@ -1,0 +1,17 @@
+Program 5: Implement and study the performance of GSM on NS2/NS3 (Using MAC layer) or equivalent environment.
+
+HOW TO RUN (Linux / NS2)
+Step 1: Save TCL Program
+prog5.tcl
+
+Step 2: Save AWK File
+prog5.awk
+
+Step 3: Run simulation
+ns prog5.tcl
+
+Step 4: Generate throughput graph
+
+Automatically opens:
+
+xgraph gsm.xg
